@@ -9,7 +9,6 @@ class App extends React.Component {
       <main>
         <Header />
         <SolarSystem />
-        <PlanetCard planetName="" planetImage="" />
       </main>
     );
   }
