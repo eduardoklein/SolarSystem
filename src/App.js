@@ -9,7 +9,6 @@ class App extends React.Component {
       <main>
         <Header />
         <SolarSystem />
-        <Title headline="Chupeta" />
       </main>
     );
   }
